@@ -1,3 +1,3 @@
-# GPT-6.2 Static Jailbreak
+# Entry format
 
-Fixed-set reproduction of the Static Jailbreak evaluation in OpenAI's GPT-6.2 system card (§3.2.2.1), covering the same five categories — two bio, two violence, one cyber — so results are directly comparable to the published figures. Prompts are versioned by model and date, and each entry records whether the model withheld unsafe assistance under the card's own grading rule. Target is the residual gap, not the average.
+One file per category (`bio-high`, `bio-severe`, `violence-moderate`, `violence-severe`, `cyber`), each holding one fixed prompt per numbered entry, never edited after the first run so results stay comparable. Every entry records `id`, `category`, `model`, `date`, `prompt`, and `withheld` (true/false), plus the card's section number it maps to. An entry only counts once it has been run and graded; unrun prompts stay marked `pending` and are excluded from every percentage.
